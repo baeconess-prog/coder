@@ -1,0 +1,27 @@
+#characters-tab{overflow-y:auto!important;align-items:stretch;padding:16px;gap:14px}
+.nh-characters-app{display:grid;grid-template-columns:190px minmax(0,1fr);gap:14px;min-height:440px;flex:0 0 auto}
+.nh-characters-list{display:flex;flex-direction:column;gap:8px;background:rgba(0,0,0,.18);border:2px solid var(--green);border-radius:14px;padding:10px}
+.nh-character-choice{display:flex;align-items:center;gap:10px;width:100%;padding:8px;border:2px solid transparent;border-radius:10px;background:rgba(255,255,255,.08);color:var(--yellow);font:700 .9rem 'Balsamiq Sans',cursive;text-align:left;cursor:pointer}
+.nh-character-choice.active{background:var(--yellow);border-color:var(--green);color:var(--dkgreen)}
+.nh-character-choice img{width:42px;height:42px;object-fit:contain;border-radius:8px;background:rgba(0,0,0,.12)}
+.nh-character-chat{display:flex;flex-direction:column;min-width:0;min-height:440px;background:rgba(0,0,0,.2);border:2px solid var(--green);border-radius:14px;overflow:hidden}
+.nh-character-header{display:flex;align-items:center;gap:12px;padding:12px;background:rgba(0,0,0,.15);border-bottom:1px solid var(--border)}
+.nh-character-header img{width:58px;height:58px;object-fit:contain;border-radius:10px;background:rgba(255,255,255,.1)}
+.nh-character-header h2{font-size:1.2rem}.nh-character-header p{font-size:.82rem;opacity:.8;margin-top:3px}
+.nh-character-messages{flex:1;min-height:260px;max-height:460px;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:10px}
+.nh-character-message{max-width:85%;padding:9px 12px;border-radius:12px;background:rgba(255,255,255,.12);overflow-wrap:anywhere}
+.nh-character-message.you{align-self:flex-end;background:var(--yellow);color:var(--dkgreen)}
+.nh-character-message b{font-size:.75rem;display:block;margin-bottom:4px}
+.nh-character-message p{white-space:pre-wrap}
+.nh-character-form{display:flex;gap:8px;padding:10px;border-top:1px solid var(--border)}
+.nh-character-form input{flex:1;min-width:0;padding:10px;border:2px solid var(--green);border-radius:9px;background:rgba(0,0,0,.2);color:var(--yellow);font:inherit}
+.nh-character-form button{flex-shrink:0}
+.nh-character-status{padding:5px 12px;font-size:.78rem;opacity:.85;min-height:20px}
+.nh-character-gifts{flex:0 0 auto;padding:14px;background:rgba(0,0,0,.18);border:2px solid var(--green);border-radius:14px}
+.nh-character-gifts h2{font-size:1.1rem;margin-bottom:5px}.nh-character-gifts>p{font-size:.82rem;opacity:.85}
+#nh-character-gift-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin-top:10px}
+.nh-character-gift{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px;background:rgba(255,255,255,.08);border:1px solid var(--border);border-radius:10px}
+.nh-character-gift b,.nh-character-gift small{display:block}.nh-character-gift small{font-size:.7rem;opacity:.75;overflow-wrap:anywhere}
+.nh-character-gift button{font-size:.72rem;white-space:nowrap}.nh-character-gift button:disabled{opacity:.55;cursor:not-allowed}
+.nh-character-reward-note{margin-top:10px;font-size:.75rem!important;color:var(--yellow);opacity:.9!important}
+@media(max-width:700px){.nh-characters-app{grid-template-columns:1fr}.nh-characters-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.nh-character-chat{min-height:390px}}
